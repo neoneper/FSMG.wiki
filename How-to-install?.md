@@ -7,7 +7,8 @@ It is important to have some version of git installed on your computer.
 ### From Unity 2019.3+:
 - To Choice Add PackageManager from URL:
 ![PackageManager](https://i.gyazo.com/278ed62a86f06aa9c37c3f5910e03dc2.png)
-- Paste this respository clone adress: https://github.com/neoneper/FSMG.git
+- If you have not installed xNode previously, do this now, paste: https://github.com/neoneper/xNode.git
+- And now Paste this respository clone adress: https://github.com/neoneper/FSMG.git
 
 ### From Unity Previous versions:
 Find and edit the (mainifest) file at root folder of the your project.
