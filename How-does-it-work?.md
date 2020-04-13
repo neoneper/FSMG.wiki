@@ -28,7 +28,7 @@ Project Panel -> Right Click -> (Context Menu) Create -> FSMG -> Graphs -> State
 
 # How the StateGraph flow works?
 
-![flowgraph](https://drive.google.com/uc?export=view&id=17OSmoCYYWXF9WnHVZTbemGyRZSFKoMir)
+![flowgraph](https://i.gyazo.com/57e9a4d292bec578bd58519493e42620.png)
 
 * Left is request input. 
 * Right is response output.
