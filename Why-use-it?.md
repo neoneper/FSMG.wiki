@@ -1,0 +1,5 @@
+You may be working on a small, medium or large game, "No giant, please!", And now it's time to create intelligence for your agents. The first thing that comes to mind is to create a finite state machine system, so you can easily manage the behavior of your agents.
+
+This is where you should evaluate using the FSMG.
+
+With it you will not need to reinvent the wheel. You will be able to focus on the specific creation of the blocks that work with your AI system, it can be for example Ai that use NavMeshAgent, native to unity, or else you bought an A * Pro package. Whatever your AI implementation , you won't have to worry about creating a graphics system to handle this. FSMG is simple, neat and clean, just waiting for you to care about your AI. The FSMG chart's workflow is ridiculously simple and creating new blocks to work with your AI is even simple.
