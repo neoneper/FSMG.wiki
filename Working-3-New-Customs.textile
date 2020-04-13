@@ -16,3 +16,52 @@ Observe que temos a opção para criar novos nós no gráfico para ações ou de
 
 É Isto que vamos fazer agora. Vamos criar  uma ação e uma decisão para trabalhar nestes nós.
 
+Antes de iniciar vamos criar 2 testes bem básicos, um para ação e outro para decisão. Vamos fazer isto apenas para testar nosso gráfico.
+
+*AI_ActionTest*:
+
+<pre><code>using XNode.FSMG.Components;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using XNode.FSMG;
+
+[CreateAssetMenu(menuName = "FSMG/AI/Actions/Test")]
+public class AI_ActionTest : AI_ActionBase
+{
+    [SerializeField]
+    private string response = "ActionTest";
+
+    public override void Execute(FSMBehaviour fsm)
+    {
+        Debug.Log(response + " by:" + this.name);
+    }
+
+   
+}
+</code></pre>
+
+*AI_DecisionTest*
+
+<pre><code>using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using XNode.FSMG;
+using XNode.FSMG.Components;
+
+[CreateAssetMenu(menuName = "FSMG/AI/Decisions/Test")]
+public class AI_DecisionTest : AI_DecisionBase
+{
+    [SerializeField]
+    private bool response = false;
+
+    public override bool Execute(FSMBehaviour fsm)
+    {
+        return response;
+    }
+}
+</code></pre>
+
+Simples assim. De uma olhada em como isso deve se parecer.
+
+!https://i.gyazo.com/fda656159236657a1acdbf4cec919432.png!
