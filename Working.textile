@@ -1,0 +1,11 @@
+Ok, agóra que você já entendeu o que é, para que serve e porquê deve usar o FSMG, é hora de aprender a criar seus próprios nós para o gráfico para manipular o comportamento da sua AI.
+Vamos fazer isto por etapas ok?
+
+1 - FSM Component
+2 - FSM Component with my AI System
+3 - Creating Custom actions and Decisions for existent nodes.
+4 - Creating new Actions and Decisions at graph for my FSM Component.
+
+
+
+
