@@ -1,0 +1,109 @@
+Tendo em mente que eu posso querer ter várias AI utilizando um mesmo gráfico, eu vou implementar um pequeno asset, que vai garantir que cada AI tenha seus próprios valores para coisas comuns, tais como velocidade de movimento, distância máxima para pontos de paradas etc. Você pode querer no futuro criar mais destas coisas. Para por exemplo valores como força de ataque, distância de pulo, quantidade de vida etc. 
+
+Para este feito, eu criei um scriptableObject chamado AIAgentStats. Nele eu pretendo colocar tudo que for relacionado à valores que devem ser pessoais para cada Agente.
+
+<pre><code>
+[CreateAssetMenu(menuName = "FSMG/AI/Stats/Agent")]
+public class AIAgentStats : ScriptableObject
+{  
+    [System.Serializable]
+    public class MoveStats
+    {
+        public float moveSpeed = 1;
+    }
+
+    [System.Serializable]
+    public class AgentStats
+    {      
+        public float pathEndThreshold = 0.1f;
+    }
+
+    public AgentStats agent;
+    public MoveStats move;
+}
+
+</code></pre>
+
+Vocês dévem se lembrar que eu amo colocar as coisas em seus devidos lugares. Olhando superficialmente para ésta extrutura fical fácil identificar onde eu poderei colocar novas informações conforme meu jogo cresce.
+
+Agora vamos dar uma olhada no FSM. 
+Irei fazer apenas 2 coisas nele e tudo estará pronto. 
+
+1 - Get and Set. Vou apenas adicionar meus getters and setters.
+2 - Vou garantir que quando meu componente iniciar, ele também inicie meu gráfico e então o mantenha atualziado conforme meu update.
+
+O Componente final deve ficar da seguinte maneira:
+!https://i.gyazo.com/19316c4178e66c51d84d331ab2e14b7b.png(FSMFinished)!
+
+Se você ja criou um gráfico, basta adicionar ele no componente selecionando no botão. Se não houver gráficos adicionados ao component, nada acontece pois nós previmos isto com uma condição no Start e também no Update.
+
+!https://i.gyazo.com/a50dc104b70dec7136d8973791440bd0.png(Inspector)!
+
+*Código Final do Componente:
+<pre><code>
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.AI;
+
+namespace XNode.FSMG.Components
+{
+    [AddComponentMenu("FSM/NavMeshAgentController")]
+    [RequireComponent(typeof(NavMeshAgent))]
+    [RequireComponent(typeof(Rigidbody))]
+    public class NavMeshAgentFSM : FSMBehaviour
+    {
+
+        private NavMeshAgent _navMeshAgent = null;
+        private Rigidbody _rigidbody = null;
+
+        [SerializeField]
+        private AIAgentStats _agentStats = null;
+
+        public AIAgentStats agentStats { get { return _agentStats; } }
+        public NavMeshAgent navMeshAgent
+        {
+            get
+            {
+
+                if (_navMeshAgent == null)
+                    _navMeshAgent = gameObject.GetComponent<NavMeshAgent>();
+                if (_navMeshAgent == null)
+                    _navMeshAgent = gameObject.AddComponent<NavMeshAgent>();
+
+                return _navMeshAgent;
+
+
+            }
+        }
+        public Rigidbody rigidBody
+        {
+            get
+            {
+                if (_rigidbody == null)
+                    _rigidbody = GetComponent<Rigidbody>();
+
+                return _rigidbody;
+            }
+        }
+       
+        private void Start()
+        {
+            if (graph != null)
+            {
+                graph.InitGraph(this);
+                navMeshAgent.enabled = true;
+                isReady = true;
+            }
+        }
+        private void Update()
+        {
+            if (!isReady) return;
+            graph.UpdateGraph(this);
+        }
+
+
+
+    }
+}
+</code></pre>
