@@ -35,6 +35,6 @@ Project Panel -> Right Click -> (Context Menu) Create -> FSMG -> Graphs -> State
 * The Color Dot: Colors dot of the Input or Output, are colors of the nodes to this connection node. Connections are typically restricted to their colors dot.
 * Start Node: Special node, created only once on the chart. This is the first node or the root node. From there, the flow of the graph starts.
 
-
+![nodeSample](https://i.gyazo.com/7019f20f76fc22473dfc7059961123ab.png)
 
 
