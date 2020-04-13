@@ -6,68 +6,28 @@ Para este feito, eu criei um scriptableObject chamado AIAgentStats. Nele eu pret
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.AI;
 
-namespace XNode.FSMG.Components
+
+[CreateAssetMenu(menuName = "FSMG/AI/Stats/Agent")]
+public class AIAgentStats : ScriptableObject
 {
-    [AddComponentMenu("FSM/NavMeshAgentController")]
-    [RequireComponent(typeof(NavMeshAgent))]
-    [RequireComponent(typeof(Rigidbody))]
-    public class NavMeshAgentFSM : FSMBehaviour
+    
+    [System.Serializable]
+    public class MoveStats
     {
-
-        private NavMeshAgent _navMeshAgent = null;
-        private Rigidbody _rigidbody = null;
-
-        [SerializeField]
-        private AIAgentStats _agentStats = null;
-
-        public AIAgentStats agentStats { get { return _agentStats; } }
-        public NavMeshAgent navMeshAgent
-        {
-            get
-            {
-
-                if (_navMeshAgent == null)
-                    _navMeshAgent = gameObject.GetComponent<NavMeshAgent>();
-                if (_navMeshAgent == null)
-                    _navMeshAgent = gameObject.AddComponent<NavMeshAgent>();
-
-                return _navMeshAgent;
-
-
-            }
-        }
-        public Rigidbody rigidBody
-        {
-            get
-            {
-                if (_rigidbody == null)
-                    _rigidbody = GetComponent<Rigidbody>();
-
-                return _rigidbody;
-            }
-        }
-       
-        private void Start()
-        {
-            if (graph != null)
-            {
-                graph.InitGraph(this);
-                navMeshAgent.enabled = true;
-                isReady = true;
-            }
-        }
-        private void Update()
-        {
-            if (!isReady) return;
-            graph.UpdateGraph(this);
-        }
-
-
-
+        public float moveSpeed = 1;
     }
+
+    [System.Serializable]
+    public class AgentStats
+    {
+        public float pathEndThreshold = 0.1f;
+    }
+
+    public AgentStats agent;   
+    public MoveStats move;
 }
+
 </code></pre>
 
 Vocês dévem se lembrar que eu amo colocar as coisas em seus devidos lugares. Olhando superficialmente para ésta extrutura fical fácil identificar onde eu poderei colocar novas informações conforme meu jogo cresce.
