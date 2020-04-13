@@ -27,11 +27,14 @@ Project Panel -> Right Click -> (Context Menu) Create -> FSMG -> Graphs -> State
 ![Context Menu](https://i.gyazo.com/d03558a3882dee8be0db59f7a6b66315.png)
 
 # How the StateGraph flow works?
-![flow](https://drive.google.com/uc?export=view&id=17OSmoCYYWXF9WnHVZTbemGyRZSFKoMir)
 
-Left is request input. 
-Right is response output.
-The Color Dot, of the Input or Output, are colors of the nodes to this connection node. Connections are typically restricted to their colors dot.
+![flowgraph](https://drive.google.com/uc?export=view&id=17OSmoCYYWXF9WnHVZTbemGyRZSFKoMir)
+
+* Left is request input. 
+* Right is response output.
+* The Color Dot: Colors dot of the Input or Output, are colors of the nodes to this connection node. Connections are typically restricted to their colors dot.
+* Start Node: Special node, created only once on the chart. This is the first node or the root node. From there, the flow of the graph starts.
+
 
 
 
