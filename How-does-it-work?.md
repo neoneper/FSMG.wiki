@@ -1,10 +1,10 @@
 # **How does it work?**
 
-1. We have the Unity.
-2. We have graphs.
-3. There are many Nodes at Graphs!
-4. These nodes are for (States, Actions and Decisions). 
-5. We have FSM Component (Finite State Machine). This is the component added to any AI (agent) in scene, which needs some graphics made by you. Keep in mind that you can have a lot of AI (agents) working with the same graph. When Play mode is activated, each AI will create a copy of the original graph to work on its own modifications. By default, there is only one abstract component so that you can create your own WSF components. It is called FSMBehaviour. You must derive it in its own component instead of Monobehavior.
+1. **We have the Unity.**
+2. **We have graphs.**
+3. **There are many Nodes at Graphs!**
+4. **These nodes are for (States, Actions and Decisions). **
+5. **We have FSM Component (Finite State Machine).** This is the component added to any AI (agent) in scene, which needs some graphics made by you. Keep in mind that you can have a lot of AI (agents) working with the same graph. When Play mode is activated, each AI will create a copy of the original graph to work on its own modifications. By default, there is only one abstract component so that you can create your own WSF components. It is called FSMBehaviour. You must derive it in its own component instead of Monobehavior.
 There is everything necessary to work with the flow of graphics. However, you may want to create your own intelligence implementation. You may want to work with NavMeshAgent, native to Unity, or work with A *, or just something crazy to drive AI crazy. Anyway. You can have many things in mind and it is for this reason that you have the freedom to create your own WSF component. Note that the new chart node or custom actions and custom decisions you create will be based on this new WSF component. Each node, each action or decision will communicate directly with the WSF that you have created.
 6. States, Actions and Decisions. Look It:
 
@@ -25,4 +25,7 @@ Decisions are responsible for notifying the connected state that it is true or f
 Project Panel -> Right Click -> (Context Menu) Create -> FSMG -> Graphs -> State Graph.
 
 ![Context Menu](https://i.gyazo.com/d03558a3882dee8be0db59f7a6b66315.png)
+
+# How the StateGraph flow works?
+![flow](https://drive.google.com/uc?id=17OSmoCYYWXF9WnHVZTbemGyRZSFKoMir
 
