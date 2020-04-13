@@ -23,6 +23,8 @@ Finite State Machine. This is the component added to any AI (agent) in scene, wh
 Keep in mind that you can have a lot of AI (agents) working with the same graph. When Play mode is activated, each AI will create a copy of the original graph to work on its own modifications.
 By default, there is only one abstract component so that you can create your own WSF components. It is called FSMBehaviour. You must derive it in its own component instead of Monobehavior.
 
+There is everything necessary to work with the flow of graphics. However, you may want to create your own intelligence implementation. You may want to work with NavMeshAgent, native to Unity, or work with A *, or just something crazy to drive AI crazy. Anyway. You can have many things in mind and it is for this reason that you have the freedom to create your own WSF component. Note that the new chart node or custom actions and custom decisions you create will be based on this new WSF component. Each node, each action or decision will communicate directly with the WSF that you have created.
+
 
 
 # **How to Create an New Graph?**
