@@ -1,6 +1,6 @@
 **1 - Criar seu próprio componente de FSM (Finite State Machine).** 
 
-Este é o "controlodaor", que estará ligado ao seu agente "AI", dentro da cena. É o FSM quem vai requisitar atualizações a algum gráfico do qual ele seja atrelado. Tenha em mente que é aqui que você deve saber que tipo de Inteligência artifical você vai utilizar em seu jogo. Para este exemplo eu vou trabalhar com o sistema nativo da Unity, chamado NavMeshAgent. No futoro você pode querer utilizar algo como A*, ou então algo burro, simplesmente para movimentos aleatórios pelo meundo. Tanto faz.
+Este é o "controlodaor", que estará ligado ao seu agente "AI", dentro da cena. É o FSM quem vai requisitar atualizações a algum gráfico do qual ele seja atrelado. Tenha em mente que é aqui que você deve saber que tipo de Inteligência artifical você vai utilizar em seu jogo. Para este exemplo eu vou trabalhar com o sistema nativo da Unity, chamado NavMeshAgent. No futoro você pode querer utilizar algo como A*, ou então algo burro, simplesmente para movimentos aleatórios pelo mundo. Tanto faz.
 
 *- NavMeshAgentFSM:*  componente que vai contrar meus NavMeshAgent's.
 
