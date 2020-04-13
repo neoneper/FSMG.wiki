@@ -37,4 +37,6 @@ Project Panel -> Right Click -> (Context Menu) Create -> FSMG -> Graphs -> State
 
 ![nodeSample](https://i.gyazo.com/7019f20f76fc22473dfc7059961123ab.png)
 
+In the image above, we are seeing an example with the loop state.
+There can be several actions and decisions connected to the loop state. All actions will be executed when this state is also being executed, and all decisions will be executed. Note that if there is more than one decision connected to the loop state, all must be true for the loop state to move to the next state connected to it.
 
