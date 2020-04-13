@@ -46,8 +46,8 @@ Se você ja criou um gráfico, basta adicionar ele no componente selecionando no
 !https://i.gyazo.com/a50dc104b70dec7136d8973791440bd0.png(Inspector)!
 
 *Código Final do Componente:
-<pre><code>
-using System.Collections;
+
+<pre><code>using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.AI;
@@ -111,5 +111,4 @@ namespace XNode.FSMG.Components
 
 
     }
-}
-</code></pre>
+}</code></pre>
