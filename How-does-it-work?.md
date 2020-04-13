@@ -27,5 +27,5 @@ Project Panel -> Right Click -> (Context Menu) Create -> FSMG -> Graphs -> State
 ![Context Menu](https://i.gyazo.com/d03558a3882dee8be0db59f7a6b66315.png)
 
 # How the StateGraph flow works?
-![flow](https://drive.google.com/uc?id=17OSmoCYYWXF9WnHVZTbemGyRZSFKoMir
+![flow](https://drive.google.com/file/d/17OSmoCYYWXF9WnHVZTbemGyRZSFKoMir)
 
