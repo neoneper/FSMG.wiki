@@ -1,0 +1,49 @@
+**1 - Criar seu próprio componente de FSM (Finite State Machine).** 
+
+Este é o "controlodaor", que estará ligado ao seu agente "AI", dentro da cena. É o FSM quem vai requisitar atualizações a algum gráfico do qual ele seja atrelado. Tenha em mente que é aqui que você deve saber que tipo de Inteligência artifical você vai utilizar em seu jogo. Para este exemplo eu vou trabalhar com o sistema nativo da Unity, chamado NavMeshAgent. No futoro você pode querer utilizar algo como A*, ou então algo burro, simplesmente para movimentos aleatórios pelo meundo. Tanto faz.
+
+*- NavMeshAgentFSM:*  componente que vai contrar meus NavMeshAgent's.
+
+<pre><code> 
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.AI;
+
+namespace XNode.FSMG.Components
+{
+    [AddComponentMenu("FSM/NavMeshAgentController")]
+    [RequireComponent(typeof(NavMeshAgent))]
+    [RequireComponent(typeof(Rigidbody))]
+    public class NavMeshAgentFSM : FSMBehaviour
+    {
+        private void Start()
+        {
+          
+        }
+        private void Update()
+        {
+          
+        }
+    }
+}
+</code></pre>
+
+Vamos observar alguns pontos interessantes até aqui. 
+
+* <pre><code>[AddComponentMenu("FSM/NavMeshAgentController")]</code></pre>. Isto é simplesmente um conforto a mais. Adicionando este atributo à minha classe eu automaticamente adiciono ele a uma categoria específica no meu AddComponent. isto é apenas porque eu adoro ter as coisas em seus devidos lugares. XD.
+
+* Ao inves de utilizar *MonoBehaviour*, minha classe esta derivando *FSMBehaviour*, esta derivação é obrigatória para que o componente possa se comunicar com algum gráfico. 
+
+* Observe também que FSMBehaviour faz parte do pacote FSMG e ele fica localizado em: *XNode.FSMG.Components*. Eu poderia simplesmente ter adicionado o pacote ao componente utilizando <pre><code>using XNode.FSMG.Components</code></pre>, mas eu realmente gosto de poder colocar as coisas em seus devidos lugares. Isto é pessoal meu, faça como achar melhor. Não existe uma obrigação aqui.
+
+* E por último, eu mencionei acima que vou trabalhar com o NavMeshAgent para minhas AI, assim sendo, eu vou criar uma obrigatoriedade dos componentes NavMeshAgent e também Rigidbody no meu controlador. 
+<pre><code>
+[RequireComponent(typeof(NavMeshAgent))]
+[RequireComponent(typeof(Rigidbody))]
+</code></pre> 
+Isto vai garantir que sempre que eu adicione ele a algum agente, esses componentes já sejam anexados automáticamente e que não possam ser removidos posteriormente. Desta maneira eu garanto que minhas referencias a eleas jamais serão nullas. Um problema a menos para se preocupar certo?.
+
+Vamos ver como ficou a cada disso!
+
+!https://i.gyazo.com/d74f2671c5f563d6d67e57ef103ab5db.png(ComponentFirstView)!
