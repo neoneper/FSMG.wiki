@@ -9,4 +9,3 @@ Keep in mind that FSMG expects you to develop your principles for actions and de
 To help you get started, you can follow the sample project. Just as the FSMG is evolving, the example project is also evolving constantly.
 
 [Examples Project](https://github.com/neoneper/FSMGExamples)
-
