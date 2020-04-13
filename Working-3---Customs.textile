@@ -1,0 +1,18 @@
+* *Primeiro vamos criar um gráfico teste para o nosso FSM.*
+
+!https://i.gyazo.com/d03558a3882dee8be0db59f7a6b66315.png!
+
+* *Criei meu primeiro estado e dei a ele uma ação vazia e uma condição vazia.
+
+!https://i.gyazo.com/d8403c09b730f1b77afd0502ba28dc2c.png!
+
+-> States -> Start;
+-> States -> Loop;
+*-> Actions -> Custom;*
+*-> Decisions -> Custom;*
+
+É Aqui que vamos começar a entender a flexibidade do FSMG. 
+Observe que temos a opção para criar novos nós no gráfico para ações ou decisões, ou podemos simplesmente adicionar uma ação e uma decisão customziada a este 2 nós especiais. Eles permitem que você faça um trabalho mais rápido, criando somente a ação e a decisão ao invés de ter que criar todo o nó. 
+
+É Isto que vamos fazer agora. Vamos criar  uma ação e uma decisão para trabalhar nestes nós.
+
