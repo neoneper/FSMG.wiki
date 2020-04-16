@@ -32,7 +32,7 @@ public class AIAgentStats : ScriptableObject
 
 Lembre-se que para criar um asset Stats você deve acessar o menu ao qual ele foi atribuido.
 <pre><code>[CreateAssetMenu(menuName = "FSMG/AI/Stats/Agent")]
-</pre></code>
+</code></pre>
 
 !https://i.gyazo.com/6898a546796ddf0a8f2affd9afd61c03.png!
 
