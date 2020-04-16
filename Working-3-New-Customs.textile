@@ -64,4 +64,6 @@ public class AI_DecisionTest : AI_DecisionBase
 
 Simples assim. De uma olhada em como isso deve se parecer.
 
+!https://i.gyazo.com/05122337ddcd0e5bd8f0e7de72a87046.gif!
+
 !https://i.gyazo.com/fda656159236657a1acdbf4cec919432.png!
