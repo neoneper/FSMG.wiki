@@ -30,6 +30,8 @@ public class AIAgentStats : ScriptableObject
 
 </code></pre>
 
+!https://i.gyazo.com/6898a546796ddf0a8f2affd9afd61c03.png!
+
 Vocês dévem se lembrar que eu amo colocar as coisas em seus devidos lugares. Olhando superficialmente para ésta extrutura fical fácil identificar onde eu poderei colocar novas informações conforme meu jogo cresce.
 
 Agora vamos dar uma olhada no FSM. 
