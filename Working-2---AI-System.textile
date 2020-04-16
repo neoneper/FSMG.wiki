@@ -30,6 +30,10 @@ public class AIAgentStats : ScriptableObject
 
 </code></pre>
 
+Lembre-se que para criar um asset Stats você deve acessar o menu ao qual ele foi atribuido.
+<pre><code>[CreateAssetMenu(menuName = "FSMG/AI/Stats/Agent")]
+</pre></code>
+
 !https://i.gyazo.com/6898a546796ddf0a8f2affd9afd61c03.png!
 
 Vocês dévem se lembrar que eu amo colocar as coisas em seus devidos lugares. Olhando superficialmente para ésta extrutura fical fácil identificar onde eu poderei colocar novas informações conforme meu jogo cresce.
@@ -116,3 +120,7 @@ namespace XNode.FSMG.Components
 }</code></pre>
 
 !https://i.gyazo.com/3ea1056bcd62037738943c010e8cbd26.png!
+
+Observe na imagem acima que eu já criei meu asset de Status de Agent, acessando o menu:
+-> Botão direito do mouse em Project -> Create ->FSMG->AI->Stats->Agent.
+Salvei com o nome BasigAgentStats.
