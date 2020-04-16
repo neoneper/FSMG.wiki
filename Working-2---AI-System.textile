@@ -124,3 +124,6 @@ namespace XNode.FSMG.Components
 Observe na imagem acima que eu já criei meu asset de Status de Agent, acessando o menu:
 -> Botão direito do mouse em Project -> Create ->FSMG->AI->Stats->Agent.
 Salvei com o nome BasigAgentStats.
+
+
+Continue em: "Working 3 New Customs Test":https://github.com/neoneper/FSMG/wiki/Working-3-New-Customs-Test
