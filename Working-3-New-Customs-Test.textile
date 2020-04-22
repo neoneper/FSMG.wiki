@@ -11,7 +11,7 @@ A Melhor e mais rapida maneira de fazer isto é criar ações e decisões que po
 !https://i.gyazo.com/d8403c09b730f1b77afd0502ba28dc2c.png!
 
 -> States -> Start;
--> States -> Loop;
+-> States -> Transition;
 *-> Actions -> Custom;*
 *-> Decisions -> Custom;*
 
