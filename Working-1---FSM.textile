@@ -45,6 +45,6 @@ Vamos observar alguns pontos interessantes até aqui.
 </code></pre> 
 Isto vai garantir que sempre que eu adicione ele a algum agente, esses componentes já sejam anexados automáticamente e que não possam ser removidos posteriormente. Desta maneira eu garanto que minhas referencias a eleas jamais serão nullas. Um problema a menos para se preocupar certo?.
 
-Vamos ver como ficou a cada disso!
+Vamos ver como ficou a cara disso!
 
 !https://i.gyazo.com/d74f2671c5f563d6d67e57ef103ab5db.png(ComponentFirstView)!
