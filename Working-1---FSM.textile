@@ -48,3 +48,5 @@ Isto vai garantir que sempre que eu adicione ele a algum agente, esses component
 Vamos ver como ficou a cara disso!
 
 !https://i.gyazo.com/d74f2671c5f563d6d67e57ef103ab5db.png(ComponentFirstView)!
+
+No futuro iremos abordar cada propriedade do componente FSMBehaviour, tais como as Variaveis, Trajetos etc...
