@@ -31,7 +31,8 @@ namespace XNode.FSMG.Components
 
 Vamos observar alguns pontos interessantes até aqui. 
 
-* <pre><code>[AddComponentMenu("FSM/NavMeshAgentController")]</code></pre>. Isto é simplesmente um conforto a mais. Adicionando este atributo à minha classe eu automaticamente adiciono ele a uma categoria específica no meu AddComponent. isto é apenas porque eu adoro ter as coisas em seus devidos lugares. XD.
+* <pre><code>[AddComponentMenu("FSM/NavMeshAgentController")]</code></pre>. Isto é simplesmente um conforto a mais. Adicionando este atributo à minha classe eu automaticamente adiciono ele a uma categoria específica no meu AddComponent. isto é apenas porque eu adoro ter as coisas em seus devidos lugares. XD. Para lembrar o AddComponent:
+!https://i.gyazo.com/16c1645e578134eca026ec4b94dbbf67.png!
 
 * Ao inves de utilizar *MonoBehaviour*, minha classe esta derivando *FSMBehaviour*, esta derivação é obrigatória para que o componente possa se comunicar com algum gráfico. 
 
