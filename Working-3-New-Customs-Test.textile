@@ -73,8 +73,15 @@ public class AI_DecisionTest : AI_DecisionBase
 }
 </code></pre>
 
-Simples assim. De uma olhada em como isso deve se parecer.
+Simples assim. 
+Para o teste nossa Ação vai simplesmente printar o nome do asset da ação continuamente e nossa decisão vai retornar Verdadeiro ou Falso, dependendo de como vc setar ele no asset criado.
+Para o teste, Crie um Nó estado de transição e conecte a ele uma ação Customizada e uma decisão customizada.
+Ambos os nós vao te pedir um Asset para trabalhar, e é agora que você vai adicionar os assets criados.
+
+De uma olhada em como isso deve se parecer.
 
 !https://i.gyazo.com/05122337ddcd0e5bd8f0e7de72a87046.gif!
 
 !https://i.gyazo.com/fda656159236657a1acdbf4cec919432.png!
+
+
