@@ -10,11 +10,18 @@ A Melhor e mais rapida maneira de fazer isto é criar ações e decisões que po
 
 !https://i.gyazo.com/d8403c09b730f1b77afd0502ba28dc2c.png!
 
--> States -> Start;
--> States -> Transition;
-*-> Actions -> Custom;*
-*-> Decisions -> Custom;*
+-> States -> Start; 
+Nó inicial, o fluxo vai partir daqui.
+-> States -> Transition; 
+Um tipo de estado de transição. Transita para o proximo estado quando todas as decisões conectadas a ele forem verdadeiras.
 
+*-> Actions -> Custom;*
+Um tipo de nó especial, ele aceita um scriptableObject para ser executado dentro do nó. Este scriptable Object sera a ponte entre nosso FSM e o nosso grafico. Poderemos fazer o grafico executar nossas ações por este meio. 
+
+*-> Decisions -> Custom;*
+Um tipo especial de nó para decisões. Ele aceita um scriptableObject para ser executado dentro do nó e assim como o custom action ele sera nossa ponta para se comunicar com nosso FSM. Lembre-se que ele executa algo e retorna TRUE ou FALSE. Simples assim.
+
+*Mão na massa*
 É Aqui que vamos começar a entender a flexibidade do FSMG. 
 Observe que temos a opção para criar novos nós no gráfico para ações ou decisões, ou podemos simplesmente adicionar uma ação e uma decisão customziada a este 2 nós especiais. Eles permitem que você faça um trabalho mais rápido, criando somente a ação e a decisão ao invés de ter que criar todo o nó. 
 
