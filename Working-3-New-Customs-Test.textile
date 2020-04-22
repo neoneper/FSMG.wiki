@@ -1,3 +1,7 @@
+Aprendemos a criar o Controlador de nossas IA. Agora precisamos fazer nosso gráfico entender nosso FSM criado. Tenha em mente que por padrã o gráfico não conhece seu componente, ele só sabe fazer coisas Genéricas, tais como, calcular. Precisamos então fazer MEIOS , Pontes que ajudem o nosso gráfico a se comunicar com o nosso FSM.
+
+A Melhor e mais rapida maneira de fazer isto é criar ações e decisões que poderemos utilizar no grafico e que falem diretamente a lingua do nosso FSM controlador. Isto vai servir de PONTE para o grafico controlar corretamente nossas IA
+
 * *Primeiro vamos criar um gráfico teste para o nosso FSM.*
 
 !https://i.gyazo.com/d03558a3882dee8be0db59f7a6b66315.png!
