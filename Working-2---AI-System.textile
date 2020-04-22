@@ -1,12 +1,11 @@
 Tendo em mente que eu posso querer ter várias AI utilizando um mesmo gráfico, eu vou implementar um pequeno asset, que vai garantir que cada AI tenha seus próprios valores para coisas comuns, tais como velocidade de movimento, distância máxima para pontos de paradas etc. Você pode querer no futuro criar mais destas coisas. Para por exemplo valores como força de ataque, distância de pulo, quantidade de vida etc. 
 
-Para este feito, eu criei um scriptableObject chamado AIAgentStats. Nele eu pretendo colocar tudo que for relacionado à valores que devem ser pessoais para cada Agente.
+Para este feito, eu criei um scriptableObject chamado AIAgentStats. Nele eu pretendo colocar tudo que for relacionado à valores que devem ser pessoais para cada Agente. Tenha em mente que este passo é algo comum para qualquer projeto, idependente de ser FSMG ou algo pessoal seu. Ésta é apenas uma maneira organziada de trabalhar, aprendi em algum tutorial da Unity e acabei levando para meus projetos.
 
 <pre><code>
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-
 
 [CreateAssetMenu(menuName = "FSMG/AI/Stats/Agent")]
 public class AIAgentStats : ScriptableObject
@@ -42,7 +41,9 @@ Agora vamos dar uma olhada no FSM.
 Irei fazer apenas 2 coisas nele e tudo estará pronto. 
 
 1 - Get and Set. Vou apenas adicionar meus getters and setters.
-2 - Vou garantir que quando meu componente iniciar, ele também inicie meu gráfico e então o mantenha atualziado conforme meu update.
+Particularmente odeia deichar referencias Publicas em meus componentes, isto pode gerar muita confusão quando terceiros trabalham no mesmo projeto, alguem pode simplesmente atribuir um outro valor a estas variaveis quando na verdade não deveriam fazer. Imaginem a cagada para saber qual componente esta mechendo em suas variaveis?. Por este motivo eu vou trabalhar com máximo possivel em PRIVATES, e por este motivo eu uso tanto Getters e Setters. Fica grande, é feio, mas é uma maneira eficaz de garantir a estabilidade de seus componentes. 
+
+2 - Vou garantir que quando meu componente iniciar, ele também inicie meu gráfico e então o mantenha atualizado conforme meu update.
 
 O Componente final deve ficar da seguinte maneira:
 !https://i.gyazo.com/19316c4178e66c51d84d331ab2e14b7b.png(FSMFinished)!
