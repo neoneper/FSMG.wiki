@@ -30,6 +30,7 @@ Observe que temos a opção para criar novos nós no gráfico para ações ou de
 Antes de iniciar vamos criar 2 testes bem básicos, um para ação e outro para decisão. Vamos fazer isto apenas para testar nosso gráfico.
 
 *AI_ActionTest*:
+Se você estiver utilizando o pacote de Exemplos NavMesh verá que ja existe um teste igual a este la.
 
 <pre><code>using XNode.FSMG.Components;
 using System.Collections;
@@ -37,8 +38,8 @@ using System.Collections.Generic;
 using UnityEngine;
 using XNode.FSMG;
 
-[CreateAssetMenu(menuName = "FSMG/AI/Actions/Test")]
-public class AI_ActionTest : AI_ActionBase
+[CreateAssetMenu(menuName = "FSMG/Test/AI/Actions/FirstTest")]
+public class AI_ActionFirstTest : AI_ActionBase
 {
     [SerializeField]
     private string response = "ActionTest";
@@ -53,6 +54,7 @@ public class AI_ActionTest : AI_ActionBase
 </code></pre>
 
 *AI_DecisionTest*
+Se você estiver utilizando o pacote de Exemplos NavMesh verá que ja existe um teste igual a este la.
 
 <pre><code>using System.Collections;
 using System.Collections.Generic;
@@ -60,8 +62,8 @@ using UnityEngine;
 using XNode.FSMG;
 using XNode.FSMG.Components;
 
-[CreateAssetMenu(menuName = "FSMG/AI/Decisions/Test")]
-public class AI_DecisionTest : AI_DecisionBase
+[CreateAssetMenu(menuName = "FSMG/AI/Test/Decisions/FirstTest")]
+public class AI_DecisionFirstTest : AI_DecisionBase
 {
     [SerializeField]
     private bool response = false;
