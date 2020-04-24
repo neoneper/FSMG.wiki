@@ -7,7 +7,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "FSMG/AI/Stats/Agent")]
+[CreateAssetMenu(menuName = "FSMG/AI/NavMeshAgent/Stats/Agent")]
 public class AIAgentStats : ScriptableObject
 {
     
@@ -30,7 +30,7 @@ public class AIAgentStats : ScriptableObject
 </code></pre>
 
 Lembre-se que para criar um asset Stats você deve acessar o menu ao qual ele foi atribuido.
-<pre><code>[CreateAssetMenu(menuName = "FSMG/AI/Stats/Agent")]
+<pre><code>[CreateAssetMenu(menuName = "FSMG/AI/NavMeshAgent/Stats/Agent")]
 </code></pre>
 
 !https://i.gyazo.com/6898a546796ddf0a8f2affd9afd61c03.png!
